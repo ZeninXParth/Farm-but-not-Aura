@@ -1,0 +1,51 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="4ezfo1t7whLiXCrDMr0O">
+    <mxGraphModel dx="1030" dy="674" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="The Complete Core Gameplay Loop" vertex="1">
+          <mxGeometry height="40" width="300" x="230" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="580" width="580" x="135" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-14" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="120" as="sourcePoint" />
+            <mxPoint x="600" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-17" edge="1" parent="1" source="mc-T2JLQ3E3Sr3us_It0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="mc-T2JLQ3E3Sr3us_It0-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="530" />
+              <mxPoint x="365" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Morning :Inspect Weather &amp;amp; Harvest Crops" vertex="1">
+          <mxGeometry height="40" width="280" x="250" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-13" edge="1" parent="1" source="mc-T2JLQ3E3Sr3us_It0-5" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="mc-T2JLQ3E3Sr3us_It0-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Daytime:&lt;div&gt;plant, water, automate via Machines&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="400" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-15" edge="1" parent="1" source="mc-T2JLQ3E3Sr3us_It0-6" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="mc-T2JLQ3E3Sr3us_It0-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Afternoon:&lt;div&gt;fish, trade at market, upgrade Gear&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="250" x="410" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Dusk/night:&lt;div&gt;defeat crops from blob Swarms&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="410" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="mc-T2JLQ3E3Sr3us_It0-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sleep at Bed\Rest:&lt;div&gt;save game, calculate daily profit , next day&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="310" x="210" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
